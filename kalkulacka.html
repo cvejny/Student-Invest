@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulačka spoření – StudentInvest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <strong class="logo-icon">💰</strong>
+    <strong class="logo-text">Student<em>Invest</em></strong>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html"><span class="nav-emoji">🏠</span><span class="nav-text">Domů</span></a></li>
+    <li><a href="kalkulacka.html" class="active"><span class="nav-emoji">🧮</span><span class="nav-text">Kalkulačka</span></a></li>
+    <li><a href="samostudium.html"><span class="nav-emoji">📘</span><span class="nav-text">Samostudium</span></a></li>
+    <li><a href="kontakt.html"><span class="nav-emoji">📬</span><span class="nav-text">O projektu</span></a></li>
+  </ul>
+</nav>
+
+<main class="page-wrap">
+
+  <header class="hero hero-compact hero-center">
+    <p class="hero-badge hero-badge-plain hero-badge-muted"><span class="badge-emoji">🧮</span> Spořicí kalkulačka</p>
+    <h1 class="section-title section-title-lg">Na co šetříš?</h1>
+    <p class="section-sub section-sub-center">Nástroj, který ti pomůže naplánovat si cestu k tvému cíli.</p>
+  </header>
+
+  <article class="card">
+    <section class="calc-grid">
+      <section id="calculatorPanel" class="calc-panel">
+        <section class="form-row">
+          <p class="field-title">Název cíle</p>
+          <p id="goalName" class="editable-field" contenteditable="true" role="textbox" aria-multiline="false"></p>
+        </section>
+
+        <section class="form-row">
+          <p class="field-title">Cílová částka (Kč)</p>
+          <p id="targetAmount" class="editable-field" contenteditable="true" role="textbox" aria-multiline="false"></p>
+        </section>
+
+        <section class="form-row">
+          <p class="field-title">Už naspořeno (Kč)</p>
+          <p id="startAmount" class="editable-field" contenteditable="true" role="textbox" aria-multiline="false"></p>
+        </section>
+
+        <section class="form-row">
+          <p class="field-title">Měsíční vklad (Kč)</p>
+          <p id="monthlyDeposit" class="editable-field" contenteditable="true" role="textbox" aria-multiline="false"></p>
+        </section>
+
+        <section class="calc-actions">
+          <button class="btn btn-primary" type="button" id="calculateBtn">Spočítat</button>
+          <button class="btn btn-secondary" type="button" id="restartBtn">Restart</button>
+        </section>
+      </section>
+
+      <section class="result-card" aria-live="polite">
+        <h3>Výsledek</h3>
+        <p id="resultMain" class="result-main">Zadej hodnoty a klikni na Spočítat</p>
+        <p id="resultMeta1" class="result-meta">Kalkulačka automaticky spočítá, za jak dlouho dosáhneš cíle.</p>
+        <p id="resultMeta2" class="result-meta"></p>
+        <ul id="resultList" class="result-list"></ul>
+      </section>
+    </section>
+  </article>
+
+</main>
+
+<footer>
+  StudentInvest – vzdělávací projekt © 2026
+</footer>
+<script src="js/kalkulacka.js"></script>
+</body>
+</html>
